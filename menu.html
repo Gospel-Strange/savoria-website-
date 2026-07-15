@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Savoria | Menu</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/menu.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+        HEADER
+=========================== -->
+
+<header>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            Savoria
+        </a>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="menu.html" class="active">Menu</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="reservation.html">Reservation</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+        <div class="nav-icons">
+
+            <a href="#" class="cart-icon" id="cartBtn">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="cart-count">0</span>
+
+            </a>
+
+        </div>
+
+        <div class="menu-btn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<!-- ===========================
+        HERO
+=========================== -->
+
+<section class="menu-hero">
+
+    <div class="menu-overlay"></div>
+
+    <div class="menu-hero-content">
+
+        <span class="hero-tag">
+            Premium Dining Experience
+        </span>
+
+        <h1>
+
+            Crafted With Passion.<br>
+
+            Served With Love.
+
+        </h1>
+
+        <p>
+
+            Explore our chef's signature dishes prepared with fresh ingredients,
+            rich flavours and elegant presentation.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#menu" class="hero-btn">
+
+                Explore Menu
+
+            </a>
+
+            <a href="reservation.html" class="hero-btn-outline">
+
+                Book a Table
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+        MENU
+=========================== -->
+
+<section class="menu-section" id="menu">
+
+    <div class="section-title">
+
+        <span>OUR MENU</span>
+
+        <h2>Discover Delicious Meals</h2>
+
+        <p>
+
+            Every dish is prepared by our experienced chefs using
+            premium ingredients sourced fresh every day.
+
+        </p>
+
+    </div>
+    <!-- ===========================
+        FILTER BUTTONS
+=========================== -->
+
+<div class="menu-filter">
+
+    <button class="filter-btn active" data-filter="all">
+        All
+    </button>
+
+    <button class="filter-btn" data-filter="pizza">
+        Pizza
+    </button>
+
+    <button class="filter-btn" data-filter="pasta">
+        Pasta
+    </button>
+
+    <button class="filter-btn" data-filter="main">
+        Main Course
+    </button>
+
+    <button class="filter-btn" data-filter="seafood">
+        Seafood
+    </button>
+
+    <button class="filter-btn" data-filter="desserts">
+        Desserts
+    </button>
+
+</div>
+
+<!-- ===========================
+        MENU GRID
+=========================== -->
+
+<div class="menu-grid">
+    <div class="menu-card" data-category="pizza">
+
+    <div class="menu-image">
+
+        <img src="images/pizza.jpg" alt="Margherita Pizza" class="food-img">
+
+        <span class="favorite">
+            <i class="fa-solid fa-heart"></i>
+        </span>
+
+        <span class="food-badge">
+            Best Seller
+        </span>
+
+    </div>
+
+    <div class="menu-content">
+
+        <span class="food-category">
+            Pizza
+        </span>
+
+        <h3>Margherita Pizza</h3>
+
+        <div class="rating">
+            ★★★★★
+        </div>
+
+        <p>
+            Fresh mozzarella, basil leaves and rich tomato sauce baked in our traditional stone oven.
+        </p>
+
+        <div class="card-bottom">
+
+            <span class="price">
+                $18
+            </span>
+
+            <button
+                class="order-btn"
+                data-name="Margherita Pizza"
+                data-price="18">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Order Now
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="menu-card" data-category="pizza">
+
+    <div class="menu-image">
+
+        <img src="images/pepperoni-pizza.jpg" alt="Pepperoni Pizza" class="food-img">
+
+        <span class="favorite">
+            <i class="fa-solid fa-heart"></i>
+        </span>
+
+    </div>
+
+    <div class="menu-content">
+
+        <span class="food-category">
+            Pizza
+        </span>
+
+        <h3>Pepperoni Pizza</h3>
+
+        <div class="rating">
+            ★★★★★
+        </div>
+
+        <p>
+            Loaded with spicy pepperoni, mozzarella cheese and our signature tomato sauce.
+        </p>
+
+        <div class="card-bottom">
+
+            <span class="price">
+                $20
+            </span>
+
+            <button
+                class="order-btn"
+                data-name="Pepperoni Pizza"
+                data-price="20">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Order Now
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="menu-card" data-category="pasta">
+
+    <div class="menu-image">
+
+        <img src="images/alfredo.jpg" alt="Creamy Alfredo" class="food-img">
+
+        <span class="favorite">
+            <i class="fa-solid fa-heart"></i>
+        </span>
+
+    </div>
+
+    <div class="menu-content">
+
+        <span class="food-category">
+            Pasta
+        </span>
+
+        <h3>Creamy Alfredo</h3>
+
+        <div class="rating">
+            ★★★★★
+        </div>
+
+        <p>
+            Creamy parmesan Alfredo sauce tossed with perfectly cooked fettuccine.
+        </p>
+
+        <div class="card-bottom">
+
+            <span class="price">$19</span>
+
+            <button
+                class="order-btn"
+                data-name="Creamy Alfredo"
+                data-price="19">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+                Order Now
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="menu-card" data-category="main">
+
+    <div class="menu-image">
+
+        <img src="images/steak.jpg" alt="Grilled Steak" class="food-img">
+
+        <span class="favorite">
+            <i class="fa-solid fa-heart"></i>
+        </span>
+
+        <span class="food-badge">
+            Chef's Choice
+        </span>
+
+    </div>
+
+    <div class="menu-content">
+
+        <span class="food-category">
+            Main Course
+        </span>
+
+        <h3>Grilled Steak</h3>
+
+        <div class="rating">
+            ★★★★★
+        </div>
+
+        <p>
+            Premium grilled beef steak served with mashed potatoes and seasonal vegetables.
+        </p>
+
+        <div class="card-bottom">
+
+            <span class="price">$28</span>
+
+            <button
+                class="order-btn"
+                data-name="Grilled Steak"
+                data-price="28">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+                Order Now
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="menu-card" data-category="seafood">
+
+    <div class="menu-image">
+
+        <img src="images/salmon.jpg" alt="Grilled Salmon" class="food-img">
+
+        <span class="favorite">
+            <i class="fa-solid fa-heart"></i>
+        </span>
+
+    </div>
+
+    <div class="menu-content">
+
+        <span class="food-category">
+            Seafood
+        </span>
+
+        <h3>Grilled Salmon</h3>
+
+        <div class="rating">
+            ★★★★★
+        </div>
+
+        <p>
+            Fresh Atlantic salmon grilled with garlic butter and served with lemon wedges.
+        </p>
+
+        <div class="card-bottom">
+
+            <span class="price">$30</span>
+
+            <button
+                class="order-btn"
+                data-name="Grilled Salmon"
+                data-price="30">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+                Order Now
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="menu-card" data-category="desserts">
+
+    <div class="menu-image">
+
+        <img src="images/lava-cake.jpg" alt="Chocolate Lava Cake" class="food-img">
+
+        <span class="favorite">
+            <i class="fa-solid fa-heart"></i>
+        </span>
+
+    </div>
+
+    <div class="menu-content">
+
+        <span class="food-category">
+            Dessert
+        </span>
+
+        <h3>Chocolate Lava Cake</h3>
+
+        <div class="rating">
+            ★★★★★
+        </div>
+
+        <p>
+            Rich molten chocolate cake served warm with creamy vanilla ice cream.
+        </p>
+
+        <div class="card-bottom">
+
+            <span class="price">$12</span>
+
+            <button
+                class="order-btn"
+                data-name="Chocolate Lava Cake"
+                data-price="12">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+                Order Now
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+</div>
+<div class="cart-sidebar">
+
+    <div class="cart-header">
+
+        <h2>Your Cart</h2>
+
+        <button class="close-cart">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+    </div>
+
+    <div class="cart-items">
+
+        <!-- Items added by JavaScript -->
+
+    </div>
+
+    <div class="cart-footer">
+
+    <h3>
+        Total:
+        <span id="cart-total">$0</span>
+    </h3>
+
+    <button class="checkout-btn">
+        Proceed to Checkout
+    </button>
+
+    <button class="clear-cart-btn">
+        Clear Cart
+    </button>
+
+</div>
+</div>
+<div class="cart-overlay"></div>
+</section>
+
+<!-- =========================
+     CHECKOUT MODAL
+========================= -->
+
+<div class="checkout-modal">
+
+    <div class="checkout-box">
+
+        <button class="close-checkout">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2>Checkout</h2>
+
+        <form id="checkout-form">
+
+            <div class="form-group">
+                <label>Full Name</label>
+                <input
+                    type="text"
+                    id="customer-name"
+                    placeholder="Enter your full name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input
+                    type="tel"
+                    id="customer-phone"
+                    placeholder="Enter phone number"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label>Delivery Address</label>
+                <textarea
+                    id="customer-address"
+                    placeholder="Enter delivery address"
+                    required
+                ></textarea>
+            </div>
+
+            <div class="form-group">
+
+                <label>Payment Method</label>
+
+                <select id="payment-method">
+
+                    <option>Cash on Delivery</option>
+
+                    <option>Card</option>
+
+                </select>
+
+            </div>
+
+            <button class="place-order-btn">
+
+                Place Order
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+<!-- =========================
+     ORDER SUCCESS MODAL
+========================= -->
+
+<div class="success-modal">
+
+    <div class="success-box">
+
+        <div class="success-icon">
+            <i class="fa-solid fa-circle-check"></i>
+        </div>
+
+        <h2>Order Placed!</h2>
+
+        <p class="success-message">
+            Thank you for choosing Savoria.
+        </p>
+
+        <div class="order-details">
+
+            <p>
+                <strong>Order ID:</strong>
+                <span id="order-id"></span>
+            </p>
+
+            <p>
+                <strong>Estimated Delivery:</strong>
+                30–40 Minutes
+            </p>
+
+        </div>
+
+        <button class="continue-btn">
+            Continue Shopping
+        </button>
+
+    </div>
+
+</div>
+<script src="js/menu.js"></script>
+
+</body>
+</html>

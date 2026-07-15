@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reservation | Savoria</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/reservation.css">
+
+</head>
+<body>
+    <header>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            Savoria
+        </a>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="menu.html">Menu</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="reservation.html" class="active">Reservation</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+        <div class="menu-btn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </div>
+
+    </nav>
+
+</header>
+<!-- ===========================
+        RESERVATION HERO
+=========================== -->
+
+<section class="reservation-hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <h1>Reserve Your Table</h1>
+
+        <p>
+            Experience unforgettable dining in a warm and elegant atmosphere.
+            Reserve your table today.
+        </p>
+
+    </div>
+
+</section>
+<!-- ===========================
+        RESERVATION
+=========================== -->
+
+<section class="reservation">
+
+    <div class="section-title">
+
+        <span>Book Now</span>
+
+        <h2>Reserve Your Table</h2>
+
+        <p>
+            Fill in your details below and we'll reserve the perfect table for you.
+        </p>
+
+    </div>
+
+    <form class="reservation-form" id="reservation-form">
+
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="email" placeholder="Email Address" required>
+
+        <input type="tel" placeholder="Phone Number" required>
+
+        <select required>
+
+            <option value="">Number of Guests</option>
+
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5 Guests</option>
+            <option>6+ Guests</option>
+
+        </select>
+
+        <input type="date" required>
+
+        <input type="time" required>
+
+        <textarea
+            placeholder="Special Requests (Optional)"
+            rows="5"></textarea>
+
+        <button class="btn">
+            Reserve Now
+        </button>
+
+    </form>
+
+</section>
+<!-- ===========================
+        RESERVATION SUCCESS MODAL
+=========================== -->
+
+<div class="reservation-success">
+
+    <div class="reservation-success-content">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <h2>Reservation Confirmed!</h2>
+
+        <p>
+            Thank you for choosing Savoria.
+            Your reservation has been successfully received.
+        </p>
+
+        <p class="reservation-id">
+            Reservation ID:
+            <strong id="reservation-id"></strong>
+        </p>
+
+        <button class="btn close-success">
+            Done
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="js/reservation.js"></script>
+</body>
+</html>
